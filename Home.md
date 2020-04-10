@@ -81,6 +81,10 @@ When user click on logout button he/she will redirect to main page of the applic
 
 https://github.com/roshna1924/KC-Donation
 
+## Report in PDF Format
+
+https://github.com/roshna1924/KC-Donation/blob/master/Reports/Project_Increment1.pdf
+
 ## Work sharing between teammates:
 
 All are equally working in developing functionalities and designing webpages.
