@@ -30,7 +30,6 @@ The main objective of this project is to design a system where donors (those who
 
 This is a screenshot Main Page of the ‘KC Donation’ web application. Here we have given ‘Sign-in’ and ‘Login’ functionalities.
 
-![img1](https://github.com/roshna1924/KC-Donation/blob/master/Screenshots%20and%20PPT/img1.png)
 ![img1](https://github.com/roshna1924/KC-Donation/blob/master/Screenshots%20and%20PPT/Increment1/img1.png)
 
 ### 2. Registration Page
@@ -38,28 +37,28 @@ This is a screenshot Main Page of the ‘KC Donation’ web application. Here we
 This is the screenshot of the registration page. First time user should sign up before he can login to the application and all the fields in this page are mandatory. We have also included some validations like both password and confirm password are same and check all the fields are filled up after the user clicks sign up.
 User type can be either ‘Donor’ or ‘Requestor’.
 
-![img3](https://github.com/roshna1924/KC-Donation/blob/master/Screenshots%20and%20PPT/img3.png)
+![img3](https://github.com/roshna1924/KC-Donation/blob/master/Screenshots%20and%20PPT/Increment1/img3.png)
 
 ### 3.	Login Page
 
 This is the screenshot of the login page. Here as the user enters his/her details it will check automatically if the credentials match with any of the users who have registered and if it matched it navigates to home page. If the credentials do not match then it prompts that username or password is wrong.
 
-![img2](https://github.com/roshna1924/KC-Donation/blob/master/Screenshots%20and%20PPT/img2.png)
+![img2](https://github.com/roshna1924/KC-Donation/blob/master/Screenshots%20and%20PPT/Increment2/img1.png)
 
 ### 4.	Forgot Password
 
  If the user forgets his/her password, then by clicking forgot password button he will be navigated to this page. Here as the user enters his email and clicks send email then an email with a new password will be sent to users account.
 
-![img4](https://github.com/roshna1924/KC-Donation/blob/master/Screenshots%20and%20PPT/img4.png)
+![img4](https://github.com/roshna1924/KC-Donation/blob/master/Screenshots%20and%20PPT/Increment1/img4.png)
 
 ### 5.	Donor Page
 
 In Donor page we have given two buttons, one is for donation and another one is for seeing history of users donation.
 When user click on logout button it will re-direct to main page of the application.
 
-![img5](https://github.com/roshna1924/KC-Donation/blob/master/Screenshots%20and%20PPT/img5.png)
+![img5](https://github.com/roshna1924/KC-Donation/blob/master/Screenshots%20and%20PPT/Increment1/img5.png)
 
-![img6](https://github.com/roshna1924/KC-Donation/blob/master/Screenshots%20and%20PPT/img6.png)
+![img6](https://github.com/roshna1924/KC-Donation/blob/master/Screenshots%20and%20PPT/Increment1/img6.png)
 
 ### 6.	Requester Page
 
@@ -67,7 +66,7 @@ This is requestor page. Here we have given history button for requestor to see h
 Whatever donor will add in his window, requester can see those item in his bucket.
 When user click on logout button he/she will redirect to main page of the application.
  
-![img7](https://github.com/roshna1924/KC-Donation/blob/master/Screenshots%20and%20PPT/img7.png)
+![img7](https://github.com/roshna1924/KC-Donation/blob/master/Screenshots%20and%20PPT/Increment1/img7.png)
 
 ## Improvement from the proposal state:
 
