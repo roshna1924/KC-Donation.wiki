@@ -31,6 +31,7 @@ The main objective of this project is to design a system where donors (those who
 This is a screenshot Main Page of the ‘KC Donation’ web application. Here we have given ‘Sign-in’ and ‘Login’ functionalities.
 
 ![img1](https://github.com/roshna1924/KC-Donation/blob/master/Screenshots%20and%20PPT/img1.png)
+![img1](https://github.com/roshna1924/KC-Donation/blob/master/Screenshots%20and%20PPT/Increment1/img1.png)
 
 ### 2. Registration Page
 
