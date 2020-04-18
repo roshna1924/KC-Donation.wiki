@@ -43,7 +43,7 @@ User type can be either ‘Donor’ or ‘Requestor’.
 
 This is the screenshot of the login page. Here as the user enters his/her details it will check automatically if the credentials match with any of the users who have registered and if it matched it navigates to home page. If the credentials do not match then it prompts that username or password is wrong.
 
-![img2](https://github.com/roshna1924/KC-Donation/blob/master/Screenshots%20and%20PPT/Increment2/img1.png)
+![img2](https://github.com/roshna1924/KC-Donation/blob/master/Screenshots%20and%20PPT/Increment1/img2.png)
 
 ### 4.	Forgot Password
 
