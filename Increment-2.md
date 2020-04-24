@@ -31,6 +31,7 @@ The main objective of this project is to design a system where donors (those who
 - This is screenshot Main Page of the ‘KC Donation’ web application. 
 - This is single page for all functionalities.
 - Here we have given ‘Sign-in’ and ‘Login’ functionalities. Also, all tabs – Home, Gallery, Contact us and About are working.
+
 ![1](https://github.com/roshna1924/KC-Donation/blob/master/Screenshots%20and%20PPT/Increment2/1.png)
 
 - When user click on ‘Gallery’, it will scroll to here.
@@ -58,8 +59,8 @@ The main objective of this project is to design a system where donors (those who
 - User length should be greater than 3.
 - Password length should be greater than 5.
 
-
 ![5](https://github.com/roshna1924/KC-Donation/blob/master/Screenshots%20and%20PPT/Increment2/5.png)
+
 ![6](https://github.com/roshna1924/KC-Donation/blob/master/Screenshots%20and%20PPT/Increment2/6.png)
 
 
@@ -110,7 +111,9 @@ The main objective of this project is to design a system where donors (those who
 - When user click on logout button he/she will redirect to main page of the application.
 
 ![14](https://github.com/roshna1924/KC-Donation/blob/master/Screenshots%20and%20PPT/Increment2/14.png)
+
 ![15](https://github.com/roshna1924/KC-Donation/blob/master/Screenshots%20and%20PPT/Increment2/15.png)
+
 ![16](https://github.com/roshna1924/KC-Donation/blob/master/Screenshots%20and%20PPT/Increment2/16.png)
 
 ### 7. Database:
@@ -121,7 +124,9 @@ The main objective of this project is to design a system where donors (those who
 - History table is to store all the actions of donors as well as requesters with their respective date and time.
 
 ![17](https://github.com/roshna1924/KC-Donation/blob/master/Screenshots%20and%20PPT/Increment2/17.png)
+
 ![18](https://github.com/roshna1924/KC-Donation/blob/master/Screenshots%20and%20PPT/Increment2/18.png)
+
 ![19](https://github.com/roshna1924/KC-Donation/blob/master/Screenshots%20and%20PPT/Increment2/19.png)
 
 
