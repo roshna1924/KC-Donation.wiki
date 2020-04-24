@@ -1,4 +1,4 @@
-                                          # Project Increment - 1
+                                          # Project Increment - 2
                                   ## CSEE 5590-0002 : Web/Mobile Programming
                                        # KC Donation Web Application
 ## Team 3
@@ -31,23 +31,22 @@ The main objective of this project is to design a system where donors (those who
 - This is screenshot Main Page of the ‘KC Donation’ web application. 
 - This is single page for all functionalities.
 - Here we have given ‘Sign-in’ and ‘Login’ functionalities. Also, all tabs – Home, Gallery, Contact us and About are working.
-
-![img1](https://github.com/roshna1924/KC-Donation/blob/master/Screenshots%20and%20PPT/Increment1/img1.png)
+![1](https://github.com/roshna1924/KC-Donation/blob/master/Screenshots%20and%20PPT/Increment2/1.png)
 
 - When user click on ‘Gallery’, it will scroll to here.
 - Users can share their pictures with, we can post those in our gallery.
 - This is just small try, so that it will encourage people to donate items.
 
-![img1](https://github.com/roshna1924/KC-Donation/blob/master/Screenshots%20and%20PPT/Increment1/img1.png)
+![2](https://github.com/roshna1924/KC-Donation/blob/master/Screenshots%20and%20PPT/Increment2/2.png)
 
 - Users can contact us from this information.
 - They care share their pictures via email to share on gallery, and encourage people.
 
-![img1](https://github.com/roshna1924/KC-Donation/blob/master/Screenshots%20and%20PPT/Increment1/img1.png)
+![3](https://github.com/roshna1924/KC-Donation/blob/master/Screenshots%20and%20PPT/Increment2/3.png)
 
--	This is just an information of our team.
+- This is just an information of our team.
 
-![img1](https://github.com/roshna1924/KC-Donation/blob/master/Screenshots%20and%20PPT/Increment1/img1.png)
+![4](https://github.com/roshna1924/KC-Donation/blob/master/Screenshots%20and%20PPT/Increment2/4.png)
 
 
 ### 2. Registration Page
@@ -60,9 +59,8 @@ The main objective of this project is to design a system where donors (those who
 - Password length should be greater than 5.
 
 
-![img3](https://github.com/roshna1924/KC-Donation/blob/master/Screenshots%20and%20PPT/Increment1/img3.png)
-![img3](https://github.com/roshna1924/KC-Donation/blob/master/Screenshots%20and%20PPT/Increment1/img3.png)
-![img3](https://github.com/roshna1924/KC-Donation/blob/master/Screenshots%20and%20PPT/Increment1/img3.png)
+![5](https://github.com/roshna1924/KC-Donation/blob/master/Screenshots%20and%20PPT/Increment2/5.png)
+![6](https://github.com/roshna1924/KC-Donation/blob/master/Screenshots%20and%20PPT/Increment2/6.png)
 
 
 ### 3.	Login Page
@@ -71,15 +69,14 @@ The main objective of this project is to design a system where donors (those who
 - Here as the user enters his/her details it will check automatically if the credentials match with any of the users who have registered and if it matched it navigates to home page. 
 - If the credentials do not match then it prompts that username or password is wrong.
 
-![img2](https://github.com/roshna1924/KC-Donation/blob/master/Screenshots%20and%20PPT/Increment1/img2.png)
-![img2](https://github.com/roshna1924/KC-Donation/blob/master/Screenshots%20and%20PPT/Increment1/img2.png)
+![6](https://github.com/roshna1924/KC-Donation/blob/master/Screenshots%20and%20PPT/Increment2/6.png)
 
 ### 4.	Forgot Password
 
 - If the user forgets his/her password, then by clicking forgot password button he will be navigated to this page. 
 - Here as the user enters his email and clicks send email then an email with a new password will be sent to users account.
 
-![img4](https://github.com/roshna1924/KC-Donation/blob/master/Screenshots%20and%20PPT/Increment1/img4.png)
+![7](https://github.com/roshna1924/KC-Donation/blob/master/Screenshots%20and%20PPT/Increment2/7.png)
 
 ### 5.	Donor Page
 
@@ -89,19 +86,19 @@ The main objective of this project is to design a system where donors (those who
 - Some food which had been requested already, so can see name of requester person and date in history table.
 - When user click on logout button it will re-direct to main page of the application.
 
-![img5](https://github.com/roshna1924/KC-Donation/blob/master/Screenshots%20and%20PPT/Increment1/img5.png)
+![8](https://github.com/roshna1924/KC-Donation/blob/master/Screenshots%20and%20PPT/Increment2/8.png)
 
-![img6](https://github.com/roshna1924/KC-Donation/blob/master/Screenshots%20and%20PPT/Increment1/img6.png)
+![9](https://github.com/roshna1924/KC-Donation/blob/master/Screenshots%20and%20PPT/Increment2/9.png)
 
-![img6](https://github.com/roshna1924/KC-Donation/blob/master/Screenshots%20and%20PPT/Increment1/img6.png)
+![10](https://github.com/roshna1924/KC-Donation/blob/master/Screenshots%20and%20PPT/Increment2/10.png)
 
-![img6](https://github.com/roshna1924/KC-Donation/blob/master/Screenshots%20and%20PPT/Increment1/img6.png)
+![11](https://github.com/roshna1924/KC-Donation/blob/master/Screenshots%20and%20PPT/Increment2/11.png)
 
-![img6](https://github.com/roshna1924/KC-Donation/blob/master/Screenshots%20and%20PPT/Increment1/img6.png)
+![12](https://github.com/roshna1924/KC-Donation/blob/master/Screenshots%20and%20PPT/Increment2/12.png)
 
 - After clicking on profile button, user can change his email-id or password.
 
-![img6](https://github.com/roshna1924/KC-Donation/blob/master/Screenshots%20and%20PPT/Increment1/img6.png)
+![13](https://github.com/roshna1924/KC-Donation/blob/master/Screenshots%20and%20PPT/Increment2/13.png)
 
 
 ### 6.	Requester Page
@@ -112,10 +109,9 @@ The main objective of this project is to design a system where donors (those who
 - When requester click on ‘History’ button, he can see items which he has requested in the past with requested date.
 - When user click on logout button he/she will redirect to main page of the application.
 
-![img7](https://github.com/roshna1924/KC-Donation/blob/master/Screenshots%20and%20PPT/Increment1/img7.png)
-![img7](https://github.com/roshna1924/KC-Donation/blob/master/Screenshots%20and%20PPT/Increment1/img7.png)
-![img7](https://github.com/roshna1924/KC-Donation/blob/master/Screenshots%20and%20PPT/Increment1/img7.png)
-![img7](https://github.com/roshna1924/KC-Donation/blob/master/Screenshots%20and%20PPT/Increment1/img7.png)
+![14](https://github.com/roshna1924/KC-Donation/blob/master/Screenshots%20and%20PPT/Increment2/14.png)
+![15](https://github.com/roshna1924/KC-Donation/blob/master/Screenshots%20and%20PPT/Increment2/15.png)
+![16](https://github.com/roshna1924/KC-Donation/blob/master/Screenshots%20and%20PPT/Increment2/16.png)
 
 ### 7. Database:
 
@@ -124,9 +120,9 @@ The main objective of this project is to design a system where donors (those who
 - Food data table to store all items, which donor has added and to delete which requester is requesting.
 - History table is to store all the actions of donors as well as requesters with their respective date and time.
 
-![img7](https://github.com/roshna1924/KC-Donation/blob/master/Screenshots%20and%20PPT/Increment1/img7.png)
-![img7](https://github.com/roshna1924/KC-Donation/blob/master/Screenshots%20and%20PPT/Increment1/img7.png)
-![img7](https://github.com/roshna1924/KC-Donation/blob/master/Screenshots%20and%20PPT/Increment1/img7.png)
+![17](https://github.com/roshna1924/KC-Donation/blob/master/Screenshots%20and%20PPT/Increment2/17.png)
+![18](https://github.com/roshna1924/KC-Donation/blob/master/Screenshots%20and%20PPT/Increment2/18.png)
+![19](https://github.com/roshna1924/KC-Donation/blob/master/Screenshots%20and%20PPT/Increment2/19.png)
 
 
 ## Improvement from Increment 1:
